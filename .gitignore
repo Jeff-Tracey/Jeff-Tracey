@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Office/document lock & temp files
+~$*
+.~lock.*#
+
+# Editor backups
+*~
+*.bak
